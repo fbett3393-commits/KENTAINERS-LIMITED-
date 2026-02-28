@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KENTAINERS LIMITED – Water Tanks</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    /* Basic Styles */
+    body { font-family: Arial, sans-serif; margin: 0; background: #f0f8ff; color: #333; }
+    header { background: #0a3d62; color: white; padding: 25px; text-align: center; }
+    header h1 { margin: 0; font-size: 2em; }
+    header p { font-size: 1.1em; color: #fcd34d; }
+
+    section { padding: 20px; max-width: 1000px; margin: auto; }
+    h2 { color: #0a3d62; margin-bottom: 15px; }
+
+    /* Tank Table */
+    .tank-category { margin-bottom: 50px; }
+    table { width: 100%; border-collapse: collapse; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+    th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+    th { background: #25D366; color: white; font-size: 1.1em; }
+    tr:hover { background: #e0f7fa; }
+
+    /* Tank Images */
+    img { max-width: 100%; border-radius: 8px; margin-top: 15px; display: none; }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      background: linear-gradient(45deg, #25D366, #128C7E);
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      margin-top: 15px;
+      transition: transform 0.3s;
+    }
+    .btn:hover { transform: scale(1.1); }
+
+    /* Contact Section */
+    .contact { background: #fffbeb; padding: 20px; border-radius: 8px; text-align: center; margin-top: 30px; }
+    .contact a { color: #25D366; font-weight: bold; text-decoration: none; }
+
+    /* WhatsApp Icon Animation */
+    .whatsapp-icon {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 60px;
+      height: 60px;
+      background: #25D366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      cursor: pointer;
+      animation: bounce 2s infinite;
+      z-index: 1000;
+    }
+    .whatsapp-icon img { width: 35px; height: 35px; }
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+      40% { transform: translateY(-15px); }
+      60% { transform: translateY(-8px); }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>KENTAINERS LIMITED</h1>
+  <p>Kentank & Roto Tanks – Quality Water Storage Solutions</p>
+</header>
+
+<section>
+
+  <!-- Kentank -->
+  <div class="tank-category">
+    <h2>Kentank Prices</h2>
+    <table>
+      <tr><th>Capacity</th><th>Price (Ksh)</th></tr>
+      <tr><td>1000 Litres</td><td>7,500</td></tr>
+      <tr><td>2000 Litres</td><td>13,500</td></tr>
+      <tr><td>3000 Litres</td><td>17,500</td></tr>
+      <tr><td>4000 Litres</td><td>21,500</td></tr>
+      <tr><td>5000 Litres</td><td>27,500</td></tr>
+      <tr><td>6000 Litres</td><td>30,500</td></tr>
+      <tr><td>8000 Litres</td><td>35,500</td></tr>
+      <tr><td>10000 Litres</td><td>48,500</td></tr>
+    </table>
+    <img src="kentank.jpg" alt="Kentank Water Tanks">
+    <a class="btn" href="https://wa.me/254762308385">Order Kentank Now</a>
+  </div>
+
+  <!-- Roto Tank -->
+  <div class="tank-category">
+    <h2>Roto Tank Prices</h2>
+    <table>
+      <tr><th>Capacity</th><th>Price (Ksh)</th></tr>
+      <tr><td>1000 Litres</td><td>4,500</td></tr>
+      <tr><td>2000 Litres</td><td>10,500</td></tr>
+      <tr><td>3000 Litres</td><td>14,500</td></tr>
+      <tr><td>4000 Litres</td><td>18,500</td></tr>
+      <tr><td>5000 Litres</td><td>24,500</td></tr>
+      <tr><td>6000 Litres</td><td>27,500</td></tr>
+      <tr><td>8000 Litres</td><td>32,500</td></tr>
+      <tr><td>10000 Litres</td><td>45,500</td></tr>
+    </table>
+    <img src="roto.jpg" alt="Roto Water Tanks">
+    <a class="btn" href="https://wa.me/254762308385">Order Roto Now</a>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 Phone / WhatsApp: <a href="https://wa.me/254762308385">+254 762 308 385</a></p>
+    <p>📧 Email: info@kentainers.co.ke</p>
+    <p>📍 Address: Nairobi, Kenya</p>
+  </div>
+
+  <!-- About Us -->
+  <section>
+    <h2>About Us</h2>
+    <p>KENTAINERS LIMITED has been supplying high-quality water tanks across Kenya since 2018. We provide Kentank and Roto tanks at affordable prices with fast delivery.</p>
+  </section>
+
+</section>
+
+<!-- Floating WhatsApp Icon -->
+<a href="https://wa.me/254762308385" class="whatsapp-icon" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+
+</body>
+  </html>
